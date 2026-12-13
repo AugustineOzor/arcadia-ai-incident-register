@@ -50,7 +50,4 @@
 - Corrective action tracking with evidence that actions work
 - Feeding lessons back into policy, oversight and vendor contracts
 
-## Author
 
-**Augustine Ozor** · AI Governance and GRC
-[LinkedIn](https://www.linkedin.com/in/augustinetettehozor/) · [Portfolio](https://augustineozor.github.io)
